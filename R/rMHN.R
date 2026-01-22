@@ -6,7 +6,7 @@
 #' ss=rMHN(n=1000, alpha=3, beta=1, gamma=1)
 #' ss=rMHN(n=1000, alpha=3, beta=1, gamma=-1)
 #' hist(ss$sample,prob=TRUE, col="grey")
-#' lines(density(ss$sample))
+#' lines(density(ss$sample))#
 #' @export
 rMHN<-function(n=1,alpha,beta,gamma){
 
